@@ -1,0 +1,9 @@
+Priya Singh
+
+Skills:
+Python
+SQL
+Pandas
+NumPy
+Machine Learning
+Data Analysis

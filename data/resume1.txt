@@ -1,0 +1,9 @@
+Siddharth 
+
+Skills:
+Python
+SQL
+Machine Learning
+Git
+OOP
+DBMS
